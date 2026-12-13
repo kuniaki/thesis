@@ -1,0 +1,14 @@
+{
+  "common": {
+    "ログイン会社名": "Example Company",
+    "会社": "Example Company"
+  },
+  "C1382": {
+    "ログイン事業場": "Example Plant",
+    "計上日From": "2025/11/28",
+    "計上日To": "2025/11/28",
+    "伝票番号": "EXAMPLE-SLIP-001",
+    "払出元_実温数量(下段)": "50.000 | 60.000",
+    "事業場": "Example Plant"
+  }
+}
